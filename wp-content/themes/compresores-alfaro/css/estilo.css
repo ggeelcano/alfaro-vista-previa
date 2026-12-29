@@ -391,6 +391,11 @@ a.page-numbers:hover{border-color:var(--tinta);background:var(--tinta);color:#ff
 .woocommerce-product-gallery__trigger *{display:none}
 .woocommerce-product-gallery--without-images .woocommerce-product-gallery__trigger{display:none}
 .flex-viewport{margin-bottom:12px}
+/* la foto se ve desde el principio, sin esperar a los guiones, y las miniaturas tienen su sitio guardado: así el texto no baja de golpe */
+.woocommerce-product-gallery.images{opacity:1!important}
+.woocommerce-product-gallery>.woocommerce-product-gallery__wrapper>.woocommerce-product-gallery__image~.woocommerce-product-gallery__image{display:none}
+.woocommerce-product-gallery:has(.woocommerce-product-gallery__image~.woocommerce-product-gallery__image):not(:has(.flex-control-thumbs))::after{content:"";display:block;margin-top:12px;padding-top:calc((100% - 32px)/5)}
+@media (scripting:none){.woocommerce-product-gallery>.woocommerce-product-gallery__wrapper>.woocommerce-product-gallery__image~.woocommerce-product-gallery__image{display:block}.woocommerce-product-gallery.woocommerce-product-gallery::after{content:none!important}}
 .flex-control-thumbs{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
 .flex-control-thumbs img{width:100%;aspect-ratio:1;object-fit:contain;border:1px solid var(--linea);border-radius:var(--r);cursor:pointer;padding:6px}
 .flex-control-thumbs img.flex-active,.flex-control-thumbs img:hover{border-color:var(--tinta)}

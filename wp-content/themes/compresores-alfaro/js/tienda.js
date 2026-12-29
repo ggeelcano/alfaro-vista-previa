@@ -64,8 +64,6 @@
     a.after(b);
     b.addEventListener('click', () => b.setAttribute('aria-expanded', b.parentElement.classList.toggle('desplegado')));
   });
-  /* las familias y los filtros van cerrados en el móvil, salvo que ya haya un filtro puesto */
-  if (matchMedia('(max-width: 899px)').matches) $$('[data-lateral]').forEach(d => { d.open = !!$('.chosen', d); });
 
   /* ---- buscador ---- */
   const f = $('[data-busca]');
