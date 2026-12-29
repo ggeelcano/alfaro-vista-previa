@@ -1,0 +1,6 @@
+/* Solo de la vista previa: la línea de aviso y lo que se tapa mientras el navegador hace lo que en la web de verdad hace el servidor */
+.vista{margin:0;padding:8px 16px;background:#FFF1C9;color:#3A2E00;font-size:14px;line-height:1.35;text-align:center}
+.vista-nota{margin:12px 0 0;font-size:15px}
+html.vista-espera .tienda__lista{visibility:hidden}
+html.vista-llena [data-vista=carrito] :is(.wc-empty-cart-message,.return-to-shop){visibility:hidden}
+@media print{.vista{display:none}}
