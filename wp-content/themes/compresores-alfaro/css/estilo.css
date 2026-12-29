@@ -391,7 +391,7 @@ a.page-numbers:hover{border-color:var(--tinta);background:var(--tinta);color:#ff
 .woocommerce-product-gallery__trigger *{display:none}
 .woocommerce-product-gallery--without-images .woocommerce-product-gallery__trigger{display:none}
 .flex-viewport{margin-bottom:12px}
-.flex-control-thumbs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.flex-control-thumbs{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
 .flex-control-thumbs img{width:100%;aspect-ratio:1;object-fit:contain;border:1px solid var(--linea);border-radius:var(--r);cursor:pointer;padding:6px}
 .flex-control-thumbs img.flex-active,.flex-control-thumbs img:hover{border-color:var(--tinta)}
 .ficha__sobre{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0 0 6px;color:var(--gris)}
