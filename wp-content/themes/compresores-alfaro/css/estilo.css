@@ -557,6 +557,16 @@ button[type=submit].woocommerce-form-login__submit:hover{background:var(--granat
 .texto table{margin:0 0 1.2em}
 .texto td,.texto th{border:1px solid var(--linea);padding:8px 10px;text-align:left}
 .texto iframe{max-width:100%}
+/* textos legales que pone su agencia (plugin alfaro-lssi-cookies) */
+.alfaro-table-wrap{overflow-x:auto;margin:0 0 1.4em}
+.alfaro-table-wrap table{width:100%;margin:0}
+.alfaro-table-wrap caption{caption-side:top;text-align:left;font-weight:600;padding:0 0 8px}
+.alfaro-table-wrap :is(td,th){vertical-align:top;overflow-wrap:anywhere}
+.alfaro-table-wrap th{background:var(--fondo);font-weight:600}
+.alfaro-id-table th{width:32%;min-width:7.5em}
+.alfaro-cookie-table{min-width:760px;font-size:.94rem}
+@media (min-width:1000px){.alfaro-table-wrap:has(.alfaro-cookie-table){width:min(1180px,calc(100vw - 2*var(--aire) - 20px))}}
+@media (max-width:480px){.alfaro-id-table{font-size:.94rem}.alfaro-id-table :is(td,th){padding-inline:8px}}
 .ficha__mas .texto{max-width:none}
 .entradas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(30px,3.4vw,50px) clamp(16px,1.8vw,26px)}
 .entradas a{display:block;color:var(--texto);text-decoration:none}
